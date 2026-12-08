@@ -1,8 +1,8 @@
 {
   "source": "Board of Governors of the Federal Reserve System (US), H.10 Foreign Exchange Rates, via FRED",
   "retrieved_with": "fredgraph.csv",
-  "updated_utc": "2026-12-01T16:05:29Z",
-  "last_observation": "2026-11-27",
+  "updated_utc": "2026-12-08T10:55:37Z",
+  "last_observation": "2026-12-04",
   "series": {
     "DEXUSAL": {
       "code": "AUD",
@@ -162,22 +162,22 @@
       "code": "USD_BROAD",
       "unit": "Index Jan 2006=100",
       "first": "2006-01-02",
-      "last": "2026-11-27",
-      "observations": 5240
+      "last": "2026-12-04",
+      "observations": 5245
     },
     "DTWEXAFEGS": {
       "code": "USD_AFE",
       "unit": "Index Jan 2006=100",
       "first": "2006-01-02",
-      "last": "2026-11-27",
-      "observations": 5240
+      "last": "2026-12-04",
+      "observations": 5245
     },
     "DTWEXEMEGS": {
       "code": "USD_EME",
       "unit": "Index Jan 2006=100",
       "first": "2006-01-02",
-      "last": "2026-11-27",
-      "observations": 5240
+      "last": "2026-12-04",
+      "observations": 5245
     }
   }
 }
