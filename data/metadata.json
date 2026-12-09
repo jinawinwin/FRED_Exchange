@@ -1,162 +1,162 @@
 {
   "source": "Board of Governors of the Federal Reserve System (US), H.10 Foreign Exchange Rates, via FRED",
   "retrieved_with": "fredgraph.csv",
-  "updated_utc": "2026-12-08T10:55:37Z",
+  "updated_utc": "2026-12-09T11:21:07Z",
   "last_observation": "2026-12-04",
   "series": {
     "DEXUSAL": {
       "code": "AUD",
       "unit": "U.S. dollars to one Australian dollar",
       "first": "1971-01-04",
-      "last": "2026-11-23",
-      "observations": 14008
+      "last": "2026-12-04",
+      "observations": 14016
     },
     "DEXBZUS": {
       "code": "BRL",
       "unit": "Brazilian reais to one U.S. dollar",
       "first": "1995-01-02",
-      "last": "2026-11-23",
-      "observations": 7998
+      "last": "2026-12-04",
+      "observations": 8006
     },
     "DEXCAUS": {
       "code": "CAD",
       "unit": "Canadian dollars to one U.S. dollar",
       "first": "1971-01-04",
-      "last": "2026-11-23",
-      "observations": 14021
+      "last": "2026-12-04",
+      "observations": 14029
     },
     "DEXCHUS": {
       "code": "CNY",
       "unit": "Chinese yuan renminbi to one U.S. dollar",
       "first": "1981-01-02",
-      "last": "2026-11-23",
-      "observations": 11455
+      "last": "2026-12-04",
+      "observations": 11463
     },
     "DEXDNUS": {
       "code": "DKK",
       "unit": "Danish kroner to one U.S. dollar",
       "first": "1971-01-04",
-      "last": "2026-11-23",
-      "observations": 14014
+      "last": "2026-12-04",
+      "observations": 14022
     },
     "DEXUSEU": {
       "code": "EUR",
       "unit": "U.S. dollars to one euro",
       "first": "1999-01-04",
-      "last": "2026-11-23",
-      "observations": 6994
+      "last": "2026-12-04",
+      "observations": 7002
     },
     "DEXHKUS": {
       "code": "HKD",
       "unit": "Hong Kong dollars to one U.S. dollar",
       "first": "1981-01-02",
-      "last": "2026-11-23",
-      "observations": 11515
+      "last": "2026-12-04",
+      "observations": 11523
     },
     "DEXINUS": {
       "code": "INR",
       "unit": "Indian rupees to one U.S. dollar",
       "first": "1973-01-02",
-      "last": "2026-11-23",
-      "observations": 13507
+      "last": "2026-12-04",
+      "observations": 13515
     },
     "DEXJPUS": {
       "code": "JPY",
       "unit": "Japanese yen to one U.S. dollar",
       "first": "1971-01-04",
-      "last": "2026-11-23",
-      "observations": 14009
+      "last": "2026-12-04",
+      "observations": 14017
     },
     "DEXKOUS": {
       "code": "KRW",
       "unit": "South Korean won to one U.S. dollar",
       "first": "1981-04-13",
-      "last": "2026-11-23",
-      "observations": 11401
+      "last": "2026-12-04",
+      "observations": 11409
     },
     "DEXMAUS": {
       "code": "MYR",
       "unit": "Malaysian ringgit to one U.S. dollar",
       "first": "1971-01-04",
-      "last": "2026-11-23",
-      "observations": 13993
+      "last": "2026-12-04",
+      "observations": 14001
     },
     "DEXMXUS": {
       "code": "MXN",
       "unit": "Mexican pesos to one U.S. dollar",
       "first": "1993-11-08",
-      "last": "2026-11-23",
-      "observations": 8283
+      "last": "2026-12-04",
+      "observations": 8291
     },
     "DEXUSNZ": {
       "code": "NZD",
       "unit": "U.S. dollars to one New Zealand dollar",
       "first": "1971-01-04",
-      "last": "2026-11-23",
-      "observations": 13999
+      "last": "2026-12-04",
+      "observations": 14007
     },
     "DEXNOUS": {
       "code": "NOK",
       "unit": "Norwegian kroner to one U.S. dollar",
       "first": "1971-01-04",
-      "last": "2026-11-23",
-      "observations": 14014
+      "last": "2026-12-04",
+      "observations": 14022
     },
     "DEXSIUS": {
       "code": "SGD",
       "unit": "Singapore dollars to one U.S. dollar",
       "first": "1981-01-02",
-      "last": "2026-11-23",
-      "observations": 11514
+      "last": "2026-12-04",
+      "observations": 11522
     },
     "DEXSFUS": {
       "code": "ZAR",
       "unit": "South African rand to one U.S. dollar",
       "first": "1980-01-02",
-      "last": "2026-11-23",
-      "observations": 11758
+      "last": "2026-12-04",
+      "observations": 11766
     },
     "DEXSLUS": {
       "code": "LKR",
       "unit": "Sri Lankan rupees to one U.S. dollar",
       "first": "1973-01-02",
-      "last": "2026-11-23",
-      "observations": 13155
+      "last": "2026-12-04",
+      "observations": 13163
     },
     "DEXSDUS": {
       "code": "SEK",
       "unit": "Swedish kronor to one U.S. dollar",
       "first": "1971-01-04",
-      "last": "2026-11-23",
-      "observations": 14014
+      "last": "2026-12-04",
+      "observations": 14022
     },
     "DEXSZUS": {
       "code": "CHF",
       "unit": "Swiss francs to one U.S. dollar",
       "first": "1971-01-04",
-      "last": "2026-11-23",
-      "observations": 14015
+      "last": "2026-12-04",
+      "observations": 14023
     },
     "DEXTAUS": {
       "code": "TWD",
       "unit": "New Taiwan dollars to one U.S. dollar",
       "first": "1983-10-03",
-      "last": "2026-11-23",
-      "observations": 10528
+      "last": "2026-12-04",
+      "observations": 10536
     },
     "DEXTHUS": {
       "code": "THB",
       "unit": "Thai baht to one U.S. dollar",
       "first": "1981-01-02",
-      "last": "2026-11-23",
-      "observations": 11434
+      "last": "2026-12-04",
+      "observations": 11442
     },
     "DEXUSUK": {
       "code": "GBP",
       "unit": "U.S. dollars to one pound sterling",
       "first": "1971-01-04",
-      "last": "2026-11-23",
-      "observations": 14015
+      "last": "2026-12-04",
+      "observations": 14023
     },
     "DTWEXBGS": {
       "code": "USD_BROAD",
